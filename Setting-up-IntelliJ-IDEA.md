@@ -2,6 +2,8 @@ TileDB-Java uses [gradle](https://gradle.org/) as a build tool. [IntelliJ IDEA](
 
 The purpose of this guide is to show how to set up IntelliJ for TileDB-Java:
 
+## Import TileDB-Java project 
+
 1. [Download IntelliJ](https://www.jetbrains.com/idea/download)
 2. Clone TileDB-Java using `git clone https://github.com/TileDB-Inc/TileDB-Java.git`
 3. If no project is currently opened in IntelliJ IDEA, click Import Project on the welcome screen. Otherwise, select File | New | Project from Existing Sources from the main menu. Note that you can also select File | Open from the main menu and choose the build.gradle file found inside TileDB-Java directory. 
@@ -10,5 +12,12 @@ The purpose of this guide is to show how to set up IntelliJ for TileDB-Java:
 
 At this point you should be able to browse and modify TileDB-Java from your IntelliJ. 
 
-Please follow our [build instructions](https://github.com/TileDB-Inc/TileDB-Java/blob/master/README.md) to run and test the code.
+## Run the examples or tests using command line
+
+Please follow our [build instructions](https://github.com/TileDB-Inc/TileDB-Java/blob/master/README.md).
+
+## Run the examples or tests from IntelliJ 
+
+1. Build the native library using `./gradlew assemble`
+2. Go to Run | Run... | Edit Configurations and add `-Djava.library.path="build"` to VM options. 
 
