@@ -2,6 +2,12 @@ TileDB-Java uses [gradle](https://gradle.org/) as a build tool. [IntelliJ IDEA](
 
 The purpose of this guide is to show how to set up IntelliJ for TileDB-Java:
 
+**NOTE FOR OSX USERS**: 
+
+IntelliJ / Gradle will not pickup the terminal `PATH` by default, which can cause issues with finding homebrew installed binaries (ex. `cmake`).  For IntelliJ / Gradle to pickup the default terminal path, launch IntelliJ from the terminal:
+
+    open -a 'IntelliJ IDEA'
+
 ## Import TileDB-Java project 
 
 1. [Download IntelliJ](https://www.jetbrains.com/idea/download)
