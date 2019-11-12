@@ -1,3 +1,9 @@
+# Tests
+
+To run the tests use:
+
+`./gradlew test`
+
 # Format
  
 To auto-format the Java source code run:
