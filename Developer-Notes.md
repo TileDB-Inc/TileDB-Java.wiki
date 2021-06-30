@@ -4,6 +4,12 @@ To run the tests use:
 
 `./gradlew test`
 
+  To run a specific test or subset of tests, use gradle's [filtering support](https://docs.gradle.org/current/userguide/java_testing.html#test_filtering), for example:
+
+  ```
+  ./gradlew test --tests "*ArrayTest*"
+  ```
+
 # Format
  
 To auto-format the Java source code run:
