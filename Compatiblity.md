@@ -47,3 +47,4 @@ This lists the compatibility of [TileDB-Java](https://github.com/TileDB-Inc/Tile
 | 0.20.X              | 2.18.X         |
 | 0.21.X              | 2.19.X         |
 | 0.22.X              | 2.20.X         |
+| 0.23.X              | 2.21.X         |
